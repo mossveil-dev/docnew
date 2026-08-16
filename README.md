@@ -13,18 +13,20 @@ A fast, modern documentation site generator written in C++. Turn a folder of Mar
 
 ## Installation
 
-### Build from source
+### From source
 
 Requires a C++20 compiler, CMake 3.15+, and Ninja.
 
 ```bash
 git clone https://github.com/yourusername/docnew.git
 cd docnew
-cmake -B build -G Ninja
+cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-The compiled binary will be at `build/docnew` (or `build/docnew.exe` on Windows).
+### Windows installer
+
+After building, run `docnew-init.exe` (found alongside `docnew.exe` in the `build/` folder) to add `docnew` to your PATH.
 
 ## Quick Start
 
@@ -82,6 +84,10 @@ By default, pages are ordered alphabetically (with `index.md` first). To control
 
 If `SUMMARY.md` is not present, `docnew` falls back to alphabetical ordering automatically.
 
+## Contributing
+
+Contributions are welcome. Feel free to open an issue or submit a pull request.
+
 ## License
 
-MIT
+Licensed under the [Apache License 2.0](LICENSE).
