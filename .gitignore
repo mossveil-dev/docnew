@@ -1,0 +1,9 @@
+﻿build/
+*.o
+*.obj
+compile_commands.json
+.cache/
+myoutput/
+*output*/
+newproject*/
+anotherproject*/
