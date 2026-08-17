@@ -18,7 +18,7 @@ A fast, modern documentation site generator written in C++. Turn a folder of Mar
 Requires a C++20 compiler, CMake 3.15+, and Ninja.
 
 ```bash
-git clone https://github.com/yourusername/docnew.git
+git clone https://github.com/mossveil-dev/docnew.git
 cd docnew
 cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
